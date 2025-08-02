@@ -1,0 +1,56 @@
+[
+  {
+    "id": "graph-theory",
+    "slot": "YP",
+    "thursday": "-",
+    "saturday": "9:45 – 11:15 AM",
+    "sunday": "9:45 – 11:15 AM",
+    "subject": "Graph Theory and Application",
+    "link": "https://meet.google.com/ijn-pasn-jra"
+  },
+  {
+    "id": "deep-learning",
+    "slot": "YQ",
+    "thursday": "-",
+    "saturday": "11:30 AM- 1:00 PM",
+    "sunday": "11:30 AM- 1:00 PM",
+    "subject": "Deep Learning",
+    "link": "https://meet.google.com/mby-hjzr-mdx"
+  },
+  {
+    "id": "technical-communication",
+    "slot": "YR2",
+    "thursday": "-",
+    "saturday": "-",
+    "sunday": "2:30 - 4:00 PM",
+    "subject": "Technical Communication",
+    "link": ""
+  },
+  {
+    "id": "system-engineering",
+    "slot": "R",
+    "thursday": "6:00 - 7:30 PM",
+    "saturday": "4:00 - 5:00 PM",
+    "sunday": "-",
+    "subject": "System Engineering and Project Management",
+    "link": "https://meet.google.com/mgj-hxjz-gux"
+  },
+  {
+    "id": "time-series",
+    "slot": "YS",
+    "thursday": "-",
+    "saturday": "5:00 - 6:30 PM",
+    "sunday": "5:00 - 6:30 PM",
+    "subject": "Time Series Analysis",
+    "link": "https://meet.google.com/shp-guzv-giu"
+  },
+  {
+    "id": "mtech-project",
+    "slot": "YT",
+    "thursday": "-",
+    "saturday": "-",
+    "sunday": "-",
+    "subject": "MTECH Project",
+    "link": ""
+  }
+]

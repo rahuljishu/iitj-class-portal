@@ -1,0 +1,17 @@
+/* --- Google Font Import --- */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+/* --- Global Centering Layout on the Body --- */
+body {
+  display: flex;
+  justify-content: center; /* Center horizontally */
+  align-items: flex-start; /* Align content to the top */
+  min-height: 100vh; /* Ensure body takes full height */
+  
+  font-family: 'Poppins', sans-serif;
+  background-color: #f4f7f6;
+  color: #333;
+  margin: 0;
+  padding: 20px; /* Add padding around the content */
+  box-sizing: border-box; /* Ensures padding is included in the element's total width and height */
+}

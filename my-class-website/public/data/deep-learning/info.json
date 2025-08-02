@@ -1,0 +1,17 @@
+{
+  "id": "deep-learning",
+  "subject": "Deep Learning",
+  "slot": "YQ",
+  "schedule": [
+    {
+      "day": "Saturday",
+      "time": "11:30 AM - 1:00 PM",
+      "link": "https://meet.google.com/mby-hjzr-mdx"
+    },
+    {
+      "day": "Sunday",
+      "time": "11:30 AM - 1:00 PM",
+      "link": "https://meet.google.com/mby-hjzr-mdx"
+    }
+  ]
+}

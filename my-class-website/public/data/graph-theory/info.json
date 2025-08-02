@@ -1,0 +1,17 @@
+{
+  "id": "graph-theory",
+  "subject": "Graph Theory and Application",
+  "slot": "YP",
+  "schedule": [
+    {
+      "day": "Saturday",
+      "time": "9:45 AM - 11:15 AM",
+      "link": "https://meet.google.com/ijn-pasn-jra"
+    },
+    {
+      "day": "Sunday",
+      "time": "9:45 AM - 11:15 AM",
+      "link": "https://meet.google.com/ijn-pasn-jra"
+    }
+  ]
+}
